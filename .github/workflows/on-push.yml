@@ -19,7 +19,7 @@ jobs:
     steps:
     - uses: actions/checkout@v7
     - name: Set up Python 3.11
-      uses: actions/setup-python@v6
+      uses: actions/setup-python@v7
       with:
         python-version: '3.11'
         cache: 'pip'
@@ -77,7 +77,7 @@ jobs:
     steps:
     - uses: actions/checkout@v7
     - name: Set up Python ${{ matrix.python-version }}
-      uses: actions/setup-python@v6
+      uses: actions/setup-python@v7
       with:
         python-version: ${{ matrix.python-version }}
         cache: 'pip'
@@ -89,7 +89,7 @@ jobs:
         poetry install
         pip install robotframework==${{ matrix.robot-version }}
     - name: Start the test server in the background
-      uses: JarvusInnovations/background-action@v1.0.7
+      uses: JarvusInnovations/background-action@v2.0.0
       with:
         run: |
           inv start-api &
