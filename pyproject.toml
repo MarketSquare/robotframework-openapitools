@@ -37,6 +37,9 @@ dependencies = [
     "pydantic >= 2.11.0",
 ]
 
+[project.optional-dependencies]
+rf6 = ["robotframework == 6.1.1", "robotframework-datadriver == 1.11.2"]
+
 [dependency-groups]
 dev = [
     "invoke >= 2.2.0",

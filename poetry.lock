@@ -2342,6 +2342,18 @@ html = ["html-to-markdown (>=3.18)"]
 
 [[package]]
 name = "robotframework"
+version = "6.1.1"
+description = "Generic automation framework for acceptance testing and robotic process automation (RPA)"
+optional = false
+python-versions = ">=3.6"
+groups = ["main", "dev", "lint-and-format", "type-checking"]
+files = [
+    {file = "robotframework-6.1.1-py3-none-any.whl", hash = "sha256:ee0d512d557e72ed760dd075525f6226baaab309010a48f9c9bf1f416ca434f7"},
+    {file = "robotframework-6.1.1.zip", hash = "sha256:3fa18f2596a4df2418c4b59abf43248327c15ed38ad8665f6a9a9c75c95d7789"},
+]
+
+[[package]]
+name = "robotframework"
 version = "7.5.1"
 description = "Generic automation framework for acceptance testing and robotic process automation (RPA)"
 optional = false
@@ -2351,6 +2363,26 @@ files = [
     {file = "robotframework-7.5.1-py3-none-any.whl", hash = "sha256:a46196098d92a30cb8b68c426d8d9a35b048d7936fc2cd9959b8c5c6f57524c8"},
     {file = "robotframework-7.5.1.tar.gz", hash = "sha256:00f63dc7b0477a137f8a9c1f2e14db8084a4d187a76f3fec6c2567875c32b932"},
 ]
+
+[[package]]
+name = "robotframework-datadriver"
+version = "1.11.2"
+description = "A library for Data-Driven Testing."
+optional = false
+python-versions = ">=3.8.0"
+groups = ["main"]
+files = [
+    {file = "robotframework_datadriver-1.11.2-py3-none-any.whl", hash = "sha256:bb59c81834e58b2e7fa6bafc8180b2d659d2a09d13ecb7c6232da281e23804aa"},
+    {file = "robotframework_datadriver-1.11.2.tar.gz", hash = "sha256:c75a3b8856e141331e65a22a6bed1a8263221ee6dad821d526f932918576fffd"},
+]
+
+[package.dependencies]
+docutils = "*"
+Pygments = "*"
+robotframework = ">=4.0.2,<8.0"
+
+[package.extras]
+xls = ["openpyxl", "pandas", "xlrd (>=1.2.0)"]
 
 [[package]]
 name = "robotframework-datadriver"
@@ -2840,7 +2872,10 @@ markupsafe = ">=2.1.1"
 [package.extras]
 watchdog = ["watchdog (>=2.3)"]
 
+[extras]
+rf6 = ["robotframework", "robotframework-datadriver"]
+
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11, <4"
-content-hash = "36302510810ae3d74dff48144d8f8584f64f6268832097dd050c1ddba60e9aeb"
+content-hash = "cf47f387bbb5abca3a0302d049c95acf4322ea13b102f405c6a2b3411301259a"
