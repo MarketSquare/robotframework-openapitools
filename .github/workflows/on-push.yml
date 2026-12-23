@@ -87,6 +87,7 @@ jobs:
         pip install poetry
         poetry config virtualenvs.create false
         poetry install
+        poetry update
     - name: Downgrade dependencies for RF 6
       if: matrix.robot-version == '6.1.1'
       run: |
