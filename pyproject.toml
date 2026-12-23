@@ -25,8 +25,8 @@ classifiers = [
 ]
 requires-python = ">=3.11, <4"
 dependencies = [
-    "robotframework >= 6.0.0, !=7.0.0",
-    "robotframework-datadriver >= 1.10.0",
+    "robotframework >= 6.1.1, !=7.0.0",
+    "robotframework-datadriver >= 1.11.2",
     "requests >= 2.31.0",
     "prance[CLI] >= 25",
     "Faker >= 38.0.0",
