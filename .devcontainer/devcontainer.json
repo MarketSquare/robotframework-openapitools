@@ -19,9 +19,7 @@
 				"ms-python.vscode-pylance",
                 "charliermarsh.ruff",
                 "d-biehl.robotcode",
-                "tamasfe.even-better-toml",
-                "ms-azuretools.vscode-docker"
-
+                "tamasfe.even-better-toml"
 			]
 		}
 	}
